@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: taskflow-config
+  labels:
+    {{- include "ssed-makeup.labels" . | nindent 4 }}
+data:
+  POSTGRES_DB: {{ .Values.postgres.database | quote }}
+  POSTGRES_USER: {{ .Values.postgres.username | quote }}
+  REDIS_URL: {{ printf "redis://redis:%v" .Values.redis.port | quote }}
+  PORT: {{ .Values.backend.service.port | quote }}
