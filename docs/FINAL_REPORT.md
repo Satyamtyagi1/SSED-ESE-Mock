@@ -42,6 +42,7 @@ devops-implementation
 
 ## Documentation
 
+- LAB1.md
 - LAB2.md
 - LAB3.md
 - LAB4.md
@@ -68,3 +69,4 @@ all-suite verification result.
 
 All six labs implemented and individually verified.
 Cumulative best verification score: 100/100.
+

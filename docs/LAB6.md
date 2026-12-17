@@ -321,3 +321,34 @@ signals that investigation or corrective action is needed.
 
 The TaskFlow monitoring stack was successfully implemented
 and officially verified with a score of 17 out of 17.
+
+## Additional Official Written Questions
+
+### Differentiate between Prometheus and Grafana.
+
+Prometheus collects, stores and queries time-series
+metrics. It also evaluates alert rules.
+
+Grafana retrieves metrics from Prometheus and presents
+them through interactive dashboards.
+
+Prometheus is responsible for metric collection and
+analysis, while Grafana primarily handles visualization.
+
+### Explain how metrics, alerts and dashboards work together.
+
+Metrics provide measurable information about application
+performance, availability and resource utilization.
+
+Alert rules continuously evaluate these metrics against
+configured thresholds to detect abnormal conditions.
+
+Dashboards visualize current and historical metrics,
+helping engineers identify the cause of slow responses
+and intermittent failures.
+
+Together, they support detection, investigation and
+recovery from production incidents.
+
+External alert notifications require a configured
+notification mechanism such as Alertmanager.
